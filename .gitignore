@@ -398,6 +398,10 @@ MSBuild_Logs/
 healthchecksdb
 
 # Backup folder for Package Reference Convert tool in Visual Studio 2017
+
+# Local appsettings
+appsettings.Development.json
+appsettings.Local.json
 MigrationBackup/
 
 # Ionide (cross platform F# VS Code tools) working folder
