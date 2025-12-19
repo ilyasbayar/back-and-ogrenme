@@ -1,0 +1,9 @@
+
+appsettings.json Burası uygulamanın ayarlarının tutulduğu yerdir.
+Ne yaptık: ConnectionStrings bölümünü ekledik (ve son adımda SQLEXPRESS için güncelledik).
+Kodun Anlamı: Uygulamaya veritabanının fiziksel konumunu tarif ettik.
+Server=.\SQLEXPRESS: Veritabanı bu bilgisayarda (local) ve adı SQLEXPRESS.
+Database=StokTakipDB: Gideceğin veritabanının adı bu.
+Trusted_Connection=True: Şifre sorma, Windows kullanıcım ile giriş yap.
+Analoji: Bu, kuryeye verilen açık adrestir. "Paketi (veriyi) şu adrese (SQLEXPRESS),
+ şu daireye (StokTakipDB) teslim et." 

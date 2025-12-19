@@ -1,0 +1,25 @@
+@model StokTakipMVC.Models.Urun
+
+<h2>Ürün Düzenle</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="mb-3">
+        <label>Ürün Adı</label>
+        <input type="text" asp-for="Ad" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+        <label>Fiyat</label>
+        <input type="number" asp-for="Fiyat" class="form-control" step="any" required />
+    </div>
+
+    <div class="mb-3">
+        <label>Stok Adedi</label>
+        <input type="number" asp-for="StokAdedi" class="form-control" required />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Güncelle</button>
+    <a href="/Urunler" class="btn btn-secondary">İptal</a>
+</form>
